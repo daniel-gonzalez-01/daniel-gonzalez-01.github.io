@@ -11,7 +11,7 @@ profile:
   more_info: >
     <p>Group in Logic and the Methodology of Science</p>
     <p>University of California, Berkeley</p>
-    <p>Berkeley, CA</p>
+    <p>741 Evans Hall</p>
 
 selected_papers: true # Shows papers with selected={true} from _bibliography/papers.bib
 social: true # Shows icons from _data/socials.yml at the bottom of the page
