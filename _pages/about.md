@@ -31,6 +31,4 @@ I am a Ph.D. candidate in the Group in Logic and the Methodology of Science at t
 
 I also teach logic and discrete mathematics at UC Berkeley, including serving as Instructor of Record for Introduction to Logic (Philosophy 12A) and Discrete Mathematics (Math 55). Previously, I received my B.A. in Philosophy (with minors in Computer Science and Mathematical Sciences) from Franciscan University of Steubenville.
 
-Feel free to reach out by email at [daniel_gonzalez@berkeley.edu](mailto:daniel_gonzalez@berkeley.edu).ll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+Feel free to reach out by email at daniel_gonzalez at berkeley dot edu
