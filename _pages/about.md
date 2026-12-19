@@ -29,6 +29,4 @@ latest_posts:
 
 I am a Ph.D. candidate in the Group in Logic and the Methodology of Science at the University of California, Berkeley, advised by Antonio Montalbán. My research focuses on the **foundations of mathematics**, particularly the intersection of **reverse mathematics** and **set theory**.
 
-I also teach logic and discrete mathematics at UC Berkeley, including serving as Instructor of Record for Introduction to Logic (Philosophy 12A) and Discrete Mathematics (Math 55). Previously, I received my B.A. in Philosophy (with minors in Computer Science and Mathematical Sciences) from Franciscan University of Steubenville.
-
 Feel free to reach out by email at daniel_gonzalez at berkeley dot edu
